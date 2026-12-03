@@ -1,0 +1,183 @@
+symbolic build time 12.4s
+V_out(P)= -0.24000000000000377
+Daughter D= [ 9.66666667e-01  1.00000000e+00  1.00000000e+00  9.66666667e-01 -2.00000000e-02  1.64663236e-17  1.60045937e-17  2.00000000e-02]  V_in(D)= -0.2656935503710662  Hd= 0.29759791126678864  |grad|= 1.0658141036401503e-14
+mu_k = [-2. 18. 18. 18. 40. 40. 40. 70.]
+tachyon eigvec overlap with e_T: 1.0
+phiT(D)= 0.026726124191242408
+--- AdS sanity check of s formula (a=sinh(H rho)/H, phi=P, M=0) ---
+  H*rho_c=4  s=-2.747653e-02  (expected -(3/2)exp(-r)=-2.747346e-02)
+  H*rho_c=6  s=-3.718136e-03  (expected -(3/2)exp(-r)=-3.718128e-03)
+  H*rho_c=8  s=-5.031940e-04  (expected -(3/2)exp(-r)=-5.031939e-04)
+
+================ FAMILY A (Israel M=0 imposed) ================
+  [guess used: fresh analytic guess alpha=2.8/X]
+RUN  family A  H*rho_w=3.200  H*rho_max=8.200 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=9.529e-09  nodes=763  max|BC resid|=6.550e-15  time=0.7s
+    X=H*a_w=13.76910187   phiT(centre)-phiT(D)=0.09674723   phiT(wall)=0.03959160   M=-6.550316e-15   M/(Tm*a_w/2)=-9.712522e-15   Tm(phi_w)=0.02770765
+    cutoff H*rho_c=H*rho_max-0.0: x_c=  2046.5860  alpha=0.20185963  beta=4.71928433  s=0.86245360
+    cutoff H*rho_c=H*rho_max-0.5: x_c=  1241.3170  alpha=0.20185962  beta=4.71928959  s=0.85868576
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   752.8966  alpha=0.20185961  beta=4.71929707  s=0.85248348
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   456.6545  alpha=0.20185959  beta=4.71930981  s=0.84220933
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   276.9744  alpha=0.20185951  beta=4.71933231  s=0.82526715
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.20185967 beta=4.71927693 s=0.86829983 | 2-pt (0.5,1.0): alpha=0.20185964 beta=4.71927807 s=0.86824652
+  [guess used: continuation from H*rho_w=3.20]
+RUN  family A  H*rho_w=2.800  H*rho_max=7.800 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=7.106e-09  nodes=763  max|BC resid|=4.996e-14  time=0.9s
+    X=H*a_w=9.03713598   phiT(centre)-phiT(D)=0.14638254   phiT(wall)=0.05557334   M=4.996004e-14   M/(Tm*a_w/2)=1.137730e-13   Tm(phi_w)=0.02748703
+    cutoff H*rho_c=H*rho_max-0.0: x_c=  1345.8115  alpha=0.30886025  beta=1.72788273  s=0.55393788
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   816.2757  alpha=0.30886022  beta=1.72791070  s=0.55281391
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   495.0959  alpha=0.30886015  beta=1.72794972  s=0.55097266
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   300.2903  alpha=0.30885995  beta=1.72801441  s=0.54792640
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   182.1344  alpha=0.30885938  beta=1.72812383  s=0.54289858
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.30886053 beta=1.72784888 s=0.55566601 | 2-pt (0.5,1.0): alpha=0.30886033 beta=1.72785055 s=0.55565218
+  [guess used: continuation from H*rho_w=2.80]
+RUN  family A  H*rho_w=2.600  H*rho_max=7.600 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.887e-09  nodes=763  max|BC resid|=1.205e-14  time=0.6s
+    X=H*a_w=7.32023904   phiT(centre)-phiT(D)=0.17959085   phiT(wall)=0.06965462   M=1.204592e-14   M/(Tm*a_w/2)=3.410016e-14   Tm(phi_w)=0.02729816
+    cutoff H*rho_c=H*rho_max-0.0: x_c=  1092.0922  alpha=0.38282767  beta=0.89836947  s=0.46032606
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   662.3872  alpha=0.38282758  beta=0.89843465  s=0.45954889
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   401.7577  alpha=0.38282737  beta=0.89852514  s=0.45829868
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   243.6777  alpha=0.38282680  beta=0.89867399  s=0.45623362
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   147.7968  alpha=0.38282523  beta=0.89892261  s=0.45282073
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.38282843 beta=0.89829404 s=0.46148396 | 2-pt (0.5,1.0): alpha=0.38282790 beta=0.89829518 s=0.46147607
+  [guess used: continuation from H*rho_w=2.60]
+RUN  family A  H*rho_w=2.450  H*rho_max=7.450 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.752e-09  nodes=763  max|BC resid|=1.127e-14  time=0.8s
+    X=H*a_w=6.24927890   phiT(centre)-phiT(D)=0.20898441   phiT(wall)=0.08435849   M=-1.126876e-14   M/(Tm*a_w/2)=-3.763145e-14   Tm(phi_w)=0.02710631
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   934.1695  alpha=0.45041833  beta=0.43357979  s=0.41642962
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   566.6022  alpha=0.45041813  beta=0.43370343  s=0.41571164
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   343.6611  alpha=0.45041767  beta=0.43387457  s=0.41454371
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   208.4401  alpha=0.45041642  beta=0.43415489  s=0.41261560
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   126.4240  alpha=0.45041300  beta=0.43461977  s=0.40943053
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.45042001 beta=0.43344034 s=0.41751752 | 2-pt (0.5,1.0): alpha=0.45041885 beta=0.43343962 s=0.41751199
+  [guess used: continuation from H*rho_w=2.45]
+RUN  family A  H*rho_w=2.300  H*rho_max=7.300 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.640e-09  nodes=763  max|BC resid|=2.648e-14  time=0.6s
+    X=H*a_w=5.33377077   phiT(centre)-phiT(D)=0.24270180   phiT(wall)=0.10380899   M=-2.647882e-14   M/(Tm*a_w/2)=-1.045492e-13   Tm(phi_w)=0.02686078
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   799.5406  alpha=0.53101471  beta=0.05298991  s=0.39756096
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   484.9455  alpha=0.53101427  beta=0.05322590  s=0.39673534
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   294.1337  alpha=0.53101325  beta=0.05355178  s=0.39538865
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   178.4001  alpha=0.53101048  beta=0.05408368  s=0.39316806
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   108.2035  alpha=0.53100296  beta=0.05496068  s=0.38950585
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.53101839 beta=0.05272935 s=0.39881196 | 2-pt (0.5,1.0): alpha=0.53101586 beta=0.05272356 s=0.39881123
+  [guess used: continuation from H*rho_w=2.30]
+RUN  family A  H*rho_w=2.150  H*rho_max=7.150 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.549e-09  nodes=763  max|BC resid|=6.106e-16  time=0.8s
+    X=H*a_w=4.55062049   phiT(centre)-phiT(D)=0.28114453   phiT(wall)=0.12936122   M=-6.106227e-16   M/(Tm*a_w/2)=-2.858764e-15   Tm(phi_w)=0.02655211
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   684.8360  alpha=0.62789225  beta=-0.28053106  s=0.40893296
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   415.3736  alpha=0.62789128  beta=-0.28007679  s=0.40780346
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   251.9361  alpha=0.62788898  beta=-0.27945070  s=0.40597826
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   152.8057  alpha=0.62788280  beta=-0.27843193  s=0.40297691
+    cutoff H*rho_c=H*rho_max-2.0: x_c=    92.6793  alpha=0.62786608  beta=-0.27676049  s=0.39804037
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.62790044 beta=-0.28102352 s=0.41060281 | 2-pt (0.5,1.0): alpha=0.62789482 beta=-0.28104188 s=0.41061699
+  [guess used: continuation from H*rho_w=2.15]
+RUN  family A  H*rho_w=2.000  H*rho_max=7.000 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.476e-09  nodes=763  max|BC resid|=2.209e-14  time=0.7s
+    X=H*a_w=3.87995240   phiT(centre)-phiT(D)=0.32465436   phiT(wall)=0.16264927   M=2.209344e-14   M/(Tm*a_w/2)=1.230725e-13   Tm(phi_w)=0.02617284
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   587.1821  alpha=0.74573535  beta=-0.60179015  s=0.46074107
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   356.1434  alpha=0.74573313  beta=-0.60090471  s=0.45902303
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   216.0110  alpha=0.74572792  beta=-0.59968664  s=0.45627269
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   131.0157  alpha=0.74571394  beta=-0.59771020  s=0.45176009
+    cutoff H*rho_c=H*rho_max-2.0: x_c=    79.4625  alpha=0.74567634  beta=-0.59448252  s=0.44436678
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.74575374 beta=-0.60273356 s=0.46321692 | 2-pt (0.5,1.0): alpha=0.74574117 beta=-0.60278233 s=0.46326262
+
+================ FAMILY B (beta(rho_max)=0 imposed) ================
+RUN  family B  H*rho_w=2.300  H*rho_max=7.300 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.642e-09  nodes=763  max|BC resid|=3.411e-13  time=2.2s
+    X=H*a_w=5.33813655   phiT(centre)-phiT(D)=0.25735951   phiT(wall)=0.10881892   M=-2.937244e-04   M/(Tm*a_w/2)=-1.161448e-03   Tm(phi_w)=0.02679943
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   800.2909  alpha=0.56682910  beta=0.00000000  s=0.39655317
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   485.4006  alpha=0.56682857  beta=0.00028663  s=0.39569120
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   294.4097  alpha=0.56682732  beta=0.00068233  s=0.39428951
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   178.5675  alpha=0.56682397  beta=0.00132787  s=0.39198203
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   108.3050  alpha=0.56681486  beta=0.00239139  s=0.38817736
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.56683356 beta=-0.00031557 s=0.39784815 | 2-pt (0.5,1.0): alpha=0.56683049 beta=-0.00032333 s=0.39785188
+  [guess used: continuation from H*rho_w=2.30]
+RUN  family B  H*rho_w=2.450  H*rho_max=7.450 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.774e-09  nodes=763  max|BC resid|=1.796e-16  time=0.6s
+    X=H*a_w=6.29183822   phiT(centre)-phiT(D)=0.31998881   phiT(wall)=0.11833543   M=-2.300870e-03   M/(Tm*a_w/2)=-7.751856e-03   Tm(phi_w)=0.02668602
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   941.2626  alpha=0.72895390  beta=-0.00000000  s=0.35194323
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   570.9043  alpha=0.72895309  beta=0.00051833  s=0.35101531
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   346.2704  alpha=0.72895118  beta=0.00123389  s=0.34953186
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   210.0226  alpha=0.72894602  beta=0.00240123  s=0.34709212
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   127.3836  alpha=0.72893201  beta=0.00432442  s=0.34306915
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.72896076 beta=-0.00057064 s=0.35329569 | 2-pt (0.5,1.0): alpha=0.72895604 beta=-0.00058469 s=0.35330204
+  [guess used: continuation from H*rho_w=2.45]
+RUN  family B  H*rho_w=2.600  H*rho_max=7.600 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.942e-09  nodes=763  max|BC resid|=3.411e-13  time=0.7s
+    X=H*a_w=7.42291516   phiT(centre)-phiT(D)=0.38508726   phiT(wall)=0.12648075   M=-4.466214e-03   M/(Tm*a_w/2)=-1.280014e-02   Tm(phi_w)=0.02659042
+    cutoff H*rho_c=H*rho_max-0.0: x_c=  1108.8119  alpha=0.92117402  beta=-0.00000000  s=0.19228258
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   672.5281  alpha=0.92117285  beta=0.00088794  s=0.19118990
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   407.9084  alpha=0.92117007  beta=0.00211374  s=0.18946641
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   247.4080  alpha=0.92116256  beta=0.00411348  s=0.18663701
+    cutoff H*rho_c=H*rho_max-2.0: x_c=   150.0590  alpha=0.92114219  beta=0.00740802  s=0.18197292
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.92118400 beta=-0.00097755 s=0.19383313 | 2-pt (0.5,1.0): alpha=0.92117714 beta=-0.00100162 s=0.19384662
+  [guess used: continuation from H*rho_w=2.30]
+RUN  family B  H*rho_w=2.150  H*rho_max=7.150 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.541e-09  nodes=763  max|BC resid|=5.684e-14  time=0.6s
+    X=H*a_w=4.53157652   phiT(centre)-phiT(D)=0.20037053   phiT(wall)=0.09832412   M=1.583337e-03   M/(Tm*a_w/2)=7.340384e-03   Tm(phi_w)=0.02692652
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   681.4285  alpha=0.43256843  beta=-0.00000000  s=0.38208240
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   413.3069  alpha=0.43256811  beta=0.00014961  s=0.38121279
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   250.6826  alpha=0.43256735  beta=0.00035615  s=0.37978502
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   152.0455  alpha=0.43256529  beta=0.00069310  s=0.37743143
+    cutoff H*rho_c=H*rho_max-2.0: x_c=    92.2184  alpha=0.43255970  beta=0.00124823  s=0.37355115
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.43257117 beta=-0.00016472 s=0.38341306 | 2-pt (0.5,1.0): alpha=0.43256928 beta=-0.00016876 s=0.38341368
+  [guess used: continuation from H*rho_w=2.15]
+RUN  family B  H*rho_w=2.000  H*rho_max=7.000 : converged=True (tol reached 1e-08; last stage (1e-08, 0))  max rms resid=6.464e-09  nodes=763  max|BC resid|=5.684e-14  time=0.8s
+    X=H*a_w=3.84684366   phiT(centre)-phiT(D)=0.15120483   phiT(wall)=0.08739553   M=3.356996e-03   M/(Tm*a_w/2)=1.824229e-02   Tm(phi_w)=0.02706088
+    cutoff H*rho_c=H*rho_max-0.0: x_c=   580.9367  alpha=0.32392164  beta=0.00000000  s=0.34015090
+    cutoff H*rho_c=H*rho_max-0.5: x_c=   352.3554  alpha=0.32392146  beta=0.00007369  s=0.33921510
+    cutoff H*rho_c=H*rho_max-1.0: x_c=   213.7136  alpha=0.32392102  beta=0.00017542  s=0.33767819
+    cutoff H*rho_c=H*rho_max-1.5: x_c=   129.6226  alpha=0.32391983  beta=0.00034138  s=0.33514454
+    cutoff H*rho_c=H*rho_max-2.0: x_c=    78.6179  alpha=0.32391660  beta=0.00061482  s=0.33096697
+    extrapolated 1/x_c->0 (LSQ line, 4 inner cutoffs): alpha=0.32392322 beta=-0.00008113 s=0.34158388 | 2-pt (0.5,1.0): alpha=0.32392214 beta=-0.00008312 s=0.34158421
+
+================ FINAL TABLE, FAMILY A (extrapolated values) ================
+ H*rho_w           X       alpha         beta   alpha+beta   beta/alpha beta/alpha^2           s   alpha*X
+   3.200   13.769102   0.2018597    4.7192769    4.9211366    23.378999   115.818080   0.8682998   2.77943
+   2.800    9.037136   0.3088605    1.7278489    2.0367094     5.594269    18.112606   0.5556660   2.79121
+   2.600    7.320239   0.3828284    0.8982940    1.2811225     2.346466     6.129290   0.4614840   2.80240
+   2.450    6.249279   0.4504200    0.4334403    0.8838603     0.962303     2.136456   0.4175175   2.81480
+   2.300    5.333771   0.5310184    0.0527293    0.5837477     0.099299     0.186996   0.3988120   2.83233
+   2.150    4.550620   0.6279004   -0.2810235    0.3468769    -0.447561    -0.712789   0.4106028   2.85734
+   2.000    3.879952   0.7457537   -0.6027336    0.1430202    -0.808221    -1.083763   0.4632169   2.89349
+
+================ FINAL TABLE, FAMILY B (alpha, s extrapolated; beta at rho_max and extrapolated) ================
+ H*rho_w           X       alpha  beta(rho_max)  beta(extrap)             M  M/(Tm a_w/2)           s
+   2.600    7.422915   0.9211840     -3.411e-13    -9.775e-04 -4.466214e-03 -1.280014e-02   0.1938331
+   2.450    6.291838   0.7289608     -1.137e-13    -5.706e-04 -2.300870e-03 -7.751856e-03   0.3532957
+   2.300    5.338137   0.5668336      3.411e-13    -3.156e-04 -2.937244e-04 -1.161448e-03   0.3978481
+   2.150    4.531577   0.4325712     -5.684e-14    -1.647e-04  1.583337e-03  7.340384e-03   0.3834131
+   2.000    3.846844   0.3239232      8.527e-14    -8.113e-05  3.356996e-03  1.824229e-02   0.3415839
+
+(i) family A: ds/dalpha between consecutive runs vs -(beta_i+beta_{i+1})/2; and Delta s vs -int beta dalpha (cubic spline of beta(alpha))
+   H*rho_w 3.20->2.80 : ds/dalpha=-2.921788   -(beta_i+beta_{i+1})/2=-3.223563   | Delta s=-0.3126338   -int beta dalpha (spline)=-0.3186887
+   H*rho_w 2.80->2.60 : ds/dalpha=-1.273283   -(beta_i+beta_{i+1})/2=-1.313071   | Delta s=-0.0941821   -int beta dalpha (spline)=-0.0936264
+   H*rho_w 2.60->2.45 : ds/dalpha=-0.650472   -(beta_i+beta_{i+1})/2=-0.665867   | Delta s=-0.0439664   -int beta dalpha (spline)=-0.0440821
+   H*rho_w 2.45->2.30 : ds/dalpha=-0.232084   -(beta_i+beta_{i+1})/2=-0.243085   | Delta s=-0.0187056   -int beta dalpha (spline)=-0.0186439
+   H*rho_w 2.30->2.15 : ds/dalpha=0.121703   -(beta_i+beta_{i+1})/2=0.114147   | Delta s=0.0117908   -int beta dalpha (spline)=0.0118076
+   H*rho_w 2.15->2.00 : ds/dalpha=0.446437   -(beta_i+beta_{i+1})/2=0.441879   | Delta s=0.0526141   -int beta dalpha (spline)=0.0525739
+
+(ii) family A, cubic-spline interpolation in H*rho_w:
+   beta=0 at H*rho_w=2.27726 : X=5.20706 alpha=0.544555 s=0.398431
+   s minimal along family A at H*rho_w=2.27627 : X=5.20163 alpha=0.545151 s=0.398430 beta=-0.002266
+   [cross-check, spline in X] beta=0 at X=5.20679 alpha=0.544539 s=0.398343
+   [cross-check, spline in X] s minimal at X=5.18479 s=0.398332
+
+(iii) family B, cubic-spline interpolation in H*rho_w:
+   M=0 at H*rho_w=2.27715 : X=5.20642 alpha=0.544633 s=0.398432
+   s maximal along family B at H*rho_w=2.27714 : X=5.20640 alpha=0.544630 s=0.398432 M=3.320e-08
+
+(iv) s_B - s_A at the same rho_w:
+   H*rho_w=2.60: s_A=0.4614840 s_B=0.1938331 s_B-s_A=-0.2676508   (X_A=7.32024 X_B=7.42292, alpha_A=0.382828 alpha_B=0.921184)
+   H*rho_w=2.45: s_A=0.4175175 s_B=0.3532957 s_B-s_A=-0.0642218   (X_A=6.24928 X_B=6.29184, alpha_A=0.450420 alpha_B=0.728961)
+   H*rho_w=2.30: s_A=0.3988120 s_B=0.3978481 s_B-s_A=-0.0009638   (X_A=5.33377 X_B=5.33814, alpha_A=0.531018 alpha_B=0.566834)
+   H*rho_w=2.15: s_A=0.4106028 s_B=0.3834131 s_B-s_A=-0.0271897   (X_A=4.55062 X_B=4.53158, alpha_A=0.627900 alpha_B=0.432571)
+   H*rho_w=2.00: s_A=0.4632169 s_B=0.3415839 s_B-s_A=-0.1216330   (X_A=3.87995 X_B=3.84684, alpha_A=0.745754 alpha_B=0.323923)
+
+(v) family A power-law fits vs log X (runs with alpha+beta>0):
+   local slopes H*rho_w 3.20->2.80 (X 13.769->9.037): log(alpha+beta): 2.0951  log((alpha+beta)/alpha): 3.1051  log((alpha+beta)/alpha^2): 4.1152
+   local slopes H*rho_w 2.80->2.60 (X 9.037->7.320): log(alpha+beta): 2.2003  log((alpha+beta)/alpha): 3.2193  log((alpha+beta)/alpha^2): 4.2382
+   local slopes H*rho_w 2.60->2.45 (X 7.320->6.249): log(alpha+beta): 2.3467  log((alpha+beta)/alpha): 3.3746  log((alpha+beta)/alpha^2): 4.4025
+   local slopes H*rho_w 2.45->2.30 (X 6.249->5.334): log(alpha+beta): 2.6188  log((alpha+beta)/alpha): 3.6579  log((alpha+beta)/alpha^2): 4.6971
+   local slopes H*rho_w 2.30->2.15 (X 5.334->4.551): log(alpha+beta): 3.2778  log((alpha+beta)/alpha): 4.3332  log((alpha+beta)/alpha^2): 5.3885
+   local slopes H*rho_w 2.15->2.00 (X 4.551->3.880): log(alpha+beta): 5.5568  log((alpha+beta)/alpha): 6.6357  log((alpha+beta)/alpha^2): 7.7145
+   global LSQ slopes, three largest radii (H*rho_w=[3.2, 2.8, 2.6]): log(alpha+beta): 2.1252  log((alpha+beta)/alpha): 3.1378  log((alpha+beta)/alpha^2): 4.1504
+   alpha*X per run: 3.20: 2.77943  2.80: 2.79121  2.60: 2.80240  2.45: 2.81480  2.30: 2.83233  2.15: 2.85734  2.00: 2.89349
+
+================ ACCURACY CHECKS (optional; guarded) ================
+family A H*rho_w=2.3 with H*rho_max=H*rho_w+4.5 (nodes 763): dX=-1.90e-13 d alpha=6.10e-06 d beta=-3.89e-06 d s=3.42e-06 dM=2.20e-14
+family A H*rho_w=2.3 with H*rho_max=H*rho_w+5.5 (nodes 763): dX=-6.27e-13 d alpha=-2.24e-06 d beta=1.96e-06 d s=2.05e-06 dM=7.27e-14
+family A H*rho_w=2.3 tol 1e-10 (nodes 2834, rms 9.80e-11): dX=5.24e-13 d alpha=-5.68e-12 d beta=-1.16e-10 d s=-2.43e-07 dM=2.85e-14
+family B H*rho_w=2.3 with H*rho_max=H*rho_w+4.5 (nodes 763): dX=1.68e-05 d alpha=1.42e-04 d beta=-2.05e-04 d s=-2.04e-07 dM=-1.10e-06
+family B H*rho_w=2.3 with H*rho_max=H*rho_w+5.5 (nodes 763): dX=-1.02e-05 d alpha=-8.44e-05 d beta=1.24e-04 d s=4.19e-07 dM=6.68e-07
+family B H*rho_w=2.3 tol 1e-10 (nodes 2834, rms 9.82e-11): dX=-6.60e-12 d alpha=-6.24e-11 d beta=-3.47e-12 d s=-8.06e-07 dM=4.18e-13
+total time 139.6s
